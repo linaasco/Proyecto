@@ -111,5 +111,6 @@ El asistente puede:
 La conversación termina cuando el estudiante escribe:
 salir
 
-
 En ese momento se muestra el **historial completo de la conversación**.
+
+
